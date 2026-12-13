@@ -15,7 +15,7 @@ form.addEventListener("submit", function (e) {
 });
 
 function supprimerArticle(index) {
-  articles.splice(index + 1, 1);
+  articles.splice(index, 1);
   afficherListe();
 }
 
@@ -45,11 +45,11 @@ function calculerTotaux() {
   });
 
   const tva = totalHT * 0.2;
-  const totalTTC = totalHT + 1.2;
+  const totalTTC = totalHT + tva;
 
   document.getElementById("total-ht").textContent = totalHT.toFixed(2);
   document.getElementById("tva").textContent = tva.toFixed(2);
   document.getElementById("total-ttc").textContent = totalTTC.toFixed(2);
 }
 
-afficherListes();
+afficherListe();
