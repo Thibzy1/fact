@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>FactuPro - Mini SaaS de facturation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>FactuPro</h1>
+    <p class="sous-titre">Créez vos factures en 2 secondes</p>
+
+    <form id="form-article">
+      <input type="text" id="nom" placeholder="Nom de l'article" required>
+      <input type="number" id="prix" placeholder="Prix HT (€)" step="0.01" required>
+      <input type="number" id="quantite" placeholder="Quantité" value="1" required>
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr><th>Article</th><th>Prix HT</th><th>Qté</th><th>Total HT</th><th></th></tr>
+      </thead>
+      <tbody id="liste"></tbody>
+    </table>
+
+    <div class="totaux">
+      <p>Total HT : <span id="total-ht">0.00</span> €</p>
+      <p>TVA (20 %) : <span id="tva">0.00</span> €</p>
+      <p class="ttc">Total TTC : <span id="total-ttc">0.00</span> €</p>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

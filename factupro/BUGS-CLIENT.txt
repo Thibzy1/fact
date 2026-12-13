@@ -1,0 +1,10 @@
+Message du client (Kevin, fondateur de FactuPro) :
+
+Salut ! Mon appli a plusieurs bugs, mes clients se plaignent :
+
+1. Quand j'ouvre la page, y'a une erreur rouge dans la console (F12).
+2. Le Total TTC est complètement faux. Pour 100 € HT, il m'affiche 101,20 € au lieu de 120 €.
+3. Quand je clique sur la croix rouge pour supprimer un article, ça supprime pas le bon !
+   (ex : j'ai 3 articles, je supprime le 1er, c'est le 2e qui disparaît)
+
+Tu peux me corriger ça sur une branche et m'envoyer une pull request ? Merci !
